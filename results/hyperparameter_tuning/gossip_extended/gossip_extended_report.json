@@ -1,0 +1,744 @@
+{
+  "results": [
+    {
+      "config": {
+        "name": "config_1",
+        "max_rounds": 50,
+        "local_epochs": 1,
+        "k_neighbors": 3,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=1, K=3, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5057,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6543,
+          "convergence": 30
+        },
+        "asset_utilization": {
+          "r2": 0.6912,
+          "convergence": 50
+        }
+      },
+      "avg_r2": 0.6170666666666668,
+      "avg_convergence": 36.666666666666664,
+      "duration": 9.10980772972107,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_17",
+        "max_rounds": 1000,
+        "local_epochs": 1,
+        "k_neighbors": 3,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=1, K=3, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5032,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6408,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.701,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.6150000000000001,
+      "avg_convergence": 43.333333333333336,
+      "duration": 8.863274097442627,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_9",
+        "max_rounds": 100,
+        "local_epochs": 1,
+        "k_neighbors": 3,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=1, K=3, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5009,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6428,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.701,
+          "convergence": 90
+        }
+      },
+      "avg_r2": 0.6149,
+      "avg_convergence": 46.666666666666664,
+      "duration": 9.972401142120361,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_5",
+        "max_rounds": 50,
+        "local_epochs": 3,
+        "k_neighbors": 3,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=3, K=3, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4768,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.662,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6988,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.6125333333333334,
+      "avg_convergence": 16.666666666666668,
+      "duration": 12.094820976257324,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_7",
+        "max_rounds": 50,
+        "local_epochs": 3,
+        "k_neighbors": 4,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=3, K=4, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4795,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6529,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.7002,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.6108666666666668,
+      "avg_convergence": 16.666666666666668,
+      "duration": 11.974250793457031,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_11",
+        "max_rounds": 100,
+        "local_epochs": 1,
+        "k_neighbors": 4,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=1, K=4, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5009,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6296,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6995,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.61,
+      "avg_convergence": 43.333333333333336,
+      "duration": 9.411783933639526,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_3",
+        "max_rounds": 50,
+        "local_epochs": 1,
+        "k_neighbors": 4,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=1, K=4, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6373,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6919,
+          "convergence": 50
+        }
+      },
+      "avg_r2": 0.6097333333333333,
+      "avg_convergence": 33.333333333333336,
+      "duration": 8.056642055511475,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_4",
+        "max_rounds": 50,
+        "local_epochs": 1,
+        "k_neighbors": 4,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=1, K=4, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4968,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6388,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6912,
+          "convergence": 10
+        }
+      },
+      "avg_r2": 0.6089333333333334,
+      "avg_convergence": 20.0,
+      "duration": 8.438254117965698,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_23",
+        "max_rounds": 1000,
+        "local_epochs": 3,
+        "k_neighbors": 4,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=3, K=4, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.469,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6552,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6957,
+          "convergence": 40
+        }
+      },
+      "avg_r2": 0.6066333333333334,
+      "avg_convergence": 20.0,
+      "duration": 15.610867977142334,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_15",
+        "max_rounds": 100,
+        "local_epochs": 3,
+        "k_neighbors": 4,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=3, K=4, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4707,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6501,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6979,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.6062333333333333,
+      "avg_convergence": 16.666666666666668,
+      "duration": 12.217918157577515,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_21",
+        "max_rounds": 1000,
+        "local_epochs": 3,
+        "k_neighbors": 3,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=3, K=3, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4689,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6458,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6993,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.6046666666666667,
+      "avg_convergence": 16.666666666666668,
+      "duration": 11.985623598098755,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_13",
+        "max_rounds": 100,
+        "local_epochs": 3,
+        "k_neighbors": 3,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=3, K=3, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4703,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6443,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6973,
+          "convergence": 40
+        }
+      },
+      "avg_r2": 0.6039666666666667,
+      "avg_convergence": 20.0,
+      "duration": 12.494374990463257,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_2",
+        "max_rounds": 50,
+        "local_epochs": 1,
+        "k_neighbors": 3,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=1, K=3, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4953,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6194,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6914,
+          "convergence": 50
+        }
+      },
+      "avg_r2": 0.6020333333333333,
+      "avg_convergence": 33.333333333333336,
+      "duration": 8.31402587890625,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_18",
+        "max_rounds": 1000,
+        "local_epochs": 1,
+        "k_neighbors": 3,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=1, K=3, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4872,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6186,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6981,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.6013000000000001,
+      "avg_convergence": 43.333333333333336,
+      "duration": 8.656023979187012,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_22",
+        "max_rounds": 1000,
+        "local_epochs": 3,
+        "k_neighbors": 3,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=3, K=3, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4758,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6306,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.696,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.6008,
+      "avg_convergence": 16.666666666666668,
+      "duration": 12.275520086288452,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_16",
+        "max_rounds": 100,
+        "local_epochs": 3,
+        "k_neighbors": 4,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=3, K=4, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.477,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6306,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6946,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.6007333333333333,
+      "avg_convergence": 16.666666666666668,
+      "duration": 12.755363702774048,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_8",
+        "max_rounds": 50,
+        "local_epochs": 3,
+        "k_neighbors": 4,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=3, K=4, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4657,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6374,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6972,
+          "convergence": 40
+        }
+      },
+      "avg_r2": 0.6001,
+      "avg_convergence": 20.0,
+      "duration": 13.075957298278809,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_20",
+        "max_rounds": 1000,
+        "local_epochs": 1,
+        "k_neighbors": 4,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=1, K=4, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4937,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6095,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6965,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.5999,
+      "avg_convergence": 43.333333333333336,
+      "duration": 8.631150960922241,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_24",
+        "max_rounds": 1000,
+        "local_epochs": 3,
+        "k_neighbors": 4,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=3, K=4, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4718,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6334,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6941,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.5997666666666667,
+      "avg_convergence": 16.666666666666668,
+      "duration": 13.717773914337158,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_6",
+        "max_rounds": 50,
+        "local_epochs": 3,
+        "k_neighbors": 3,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=3, K=3, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4678,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.633,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6967,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.5991666666666666,
+      "avg_convergence": 16.666666666666668,
+      "duration": 12.903672933578491,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_10",
+        "max_rounds": 100,
+        "local_epochs": 1,
+        "k_neighbors": 3,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=1, K=3, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5027,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.5905,
+          "convergence": 20
+        },
+        "asset_utilization": {
+          "r2": 0.6965,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.5965666666666666,
+      "avg_convergence": 43.333333333333336,
+      "duration": 9.011797904968262,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_12",
+        "max_rounds": 100,
+        "local_epochs": 1,
+        "k_neighbors": 4,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=1, K=4, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5027,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.5802,
+          "convergence": 30
+        },
+        "asset_utilization": {
+          "r2": 0.6992,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.5940333333333333,
+      "avg_convergence": 46.666666666666664,
+      "duration": 9.276737213134766,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_19",
+        "max_rounds": 1000,
+        "local_epochs": 1,
+        "k_neighbors": 4,
+        "momentum": 0.0,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=1, K=4, Momentum=0.0"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5032,
+          "convergence": 30
+        },
+        "cost_per_teu_km": {
+          "r2": 0.5694,
+          "convergence": 30
+        },
+        "asset_utilization": {
+          "r2": 0.7005,
+          "convergence": 80
+        }
+      },
+      "avg_r2": 0.5910333333333333,
+      "avg_convergence": 46.666666666666664,
+      "duration": 9.642608165740967,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_14",
+        "max_rounds": 100,
+        "local_epochs": 3,
+        "k_neighbors": 3,
+        "momentum": 0.5,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=3, K=3, Momentum=0.5"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.4608,
+          "convergence": 10
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6173,
+          "convergence": 10
+        },
+        "asset_utilization": {
+          "r2": 0.6947,
+          "convergence": 30
+        }
+      },
+      "avg_r2": 0.5909333333333334,
+      "avg_convergence": 16.666666666666668,
+      "duration": 13.938087224960327,
+      "success": true
+    }
+  ],
+  "base_config": {
+    "config": {
+      "name": "config_1",
+      "max_rounds": 50,
+      "local_epochs": 1,
+      "k_neighbors": 3,
+      "momentum": 0.0,
+      "patience": 30,
+      "description": "Rounds=50, Epochs=1, K=3, Momentum=0.0"
+    },
+    "metrics": {
+      "eta": {
+        "r2": 0.5057,
+        "convergence": 30
+      },
+      "cost_per_teu_km": {
+        "r2": 0.6543,
+        "convergence": 30
+      },
+      "asset_utilization": {
+        "r2": 0.6912,
+        "convergence": 50
+      }
+    },
+    "avg_r2": 0.6170666666666668,
+    "avg_convergence": 36.666666666666664,
+    "duration": 9.10980772972107,
+    "success": true
+  },
+  "base_rank": 1,
+  "best_config": {
+    "name": "config_1",
+    "max_rounds": 50,
+    "local_epochs": 1,
+    "k_neighbors": 3,
+    "momentum": 0.0,
+    "patience": 30,
+    "description": "Rounds=50, Epochs=1, K=3, Momentum=0.0"
+  },
+  "fixed_params": {
+    "k_neighbors": 4,
+    "topology": "k_regular"
+  },
+  "verdict": "OPTIMAL"
+}

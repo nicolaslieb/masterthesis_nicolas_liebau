@@ -1,0 +1,68 @@
+IMPROVED GOSSIP LEARNING - ETA_PREDICTION
+======================================================================
+
+Configuration:
+  Personalization: True
+  Fine-tuning: True
+  Topology: k_regular
+  k-neighbors: 4
+  Global rounds: 1000
+  Local epochs: 1
+
+Results Summary:
+----------------------------------------
+
+ridge:
+  Final R²: 0.5136
+  Final MAE: 2.7933
+  Final consensus: 0.012244
+  Convergence round: 2
+  Fine-tuning improvement: +-0.0214
+
+sgd:
+  Final R²: 0.4050
+  Final MAE: 3.1302
+  Final consensus: 0.020456
+  Convergence round: 17
+  Fine-tuning improvement: +-0.0560
+
+neural_network:
+  Final R²: 0.5021
+  Final MAE: 2.8470
+  Final consensus: 0.000002
+  Convergence round: 31
+  Fine-tuning improvement: +-0.0508
+
+
+MODEL PERFORMANCE BY NODE (Test R²):
+----------------------------------------
+model     neural_network  ridge    sgd
+node_id                               
+NODE_000          0.5122 0.5146 0.4571
+NODE_001          0.4606 0.4619 0.3119
+NODE_002          0.4603 0.4728 0.2563
+NODE_003          0.5091 0.5393 0.4263
+NODE_004          0.5411 0.6084 0.4956
+NODE_005          0.5295 0.4850 0.4826
+
+MODEL PERFORMANCE BY NODE (Test MAE):
+----------------------------------------
+model     neural_network  ridge  sgd
+node_id                             
+NODE_000            3.81   3.73 4.11
+NODE_001            2.34   2.20 2.57
+NODE_002            2.68   2.61 3.23
+NODE_003            2.55   2.54 2.83
+NODE_004            2.29   2.06 2.41
+NODE_005            3.42   3.62 3.63
+
+MODEL PERFORMANCE BY NODE (Test RMSE):
+----------------------------------------
+model     neural_network  ridge  sgd
+node_id                             
+NODE_000            5.33   5.32 5.63
+NODE_001            2.91   2.91 3.29
+NODE_002            3.65   3.61 4.29
+NODE_003            3.34   3.23 3.61
+NODE_004            3.09   2.86 3.24
+NODE_005            4.36   4.56 4.57

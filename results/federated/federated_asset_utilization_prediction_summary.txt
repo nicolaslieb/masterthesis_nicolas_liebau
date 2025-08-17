@@ -1,0 +1,65 @@
+IMPROVED FEDERATED LEARNING - ASSET_UTILIZATION_PREDICTION SUMMARY
+======================================================================
+
+Timestamp: 2025-08-16 18:24:29
+
+BEST CONFIGURATION:
+----------------------------------------
+Model: neural_network
+Aggregation method: FedAvg
+Local epochs: 1
+Global rounds: 1000
+Best R²: 0.6214
+Convergence round: 549
+Total communication: 519.61 MB
+Total time: 8.49 seconds
+
+MODEL PERFORMANCE BY NODE (Test R²):
+----------------------------------------
+model     neural_network  ridge    sgd
+node_id                               
+NODE_000          0.7722 0.8078 0.7651
+NODE_001          0.6426 0.6849 0.6587
+NODE_002          0.6567 0.6752 0.6531
+NODE_003          0.7560 0.7806 0.7583
+NODE_004          0.6247 0.6716 0.6311
+NODE_005          0.6889 0.7258 0.6756
+
+MODEL PERFORMANCE BY NODE (Test MAE):
+----------------------------------------
+model     neural_network  ridge  sgd
+node_id                             
+NODE_000            8.72   7.99 8.69
+NODE_001            9.13   8.59 9.06
+NODE_002            9.38   9.31 9.59
+NODE_003            8.79   8.21 8.81
+NODE_004            8.76   8.28 8.61
+NODE_005            8.88   8.31 9.13
+
+MODEL PERFORMANCE BY NODE (Test RMSE):
+----------------------------------------
+model     neural_network  ridge   sgd
+node_id                              
+NODE_000           10.68   9.80 10.84
+NODE_001           11.46  10.76 11.20
+NODE_002           11.82  11.50 11.89
+NODE_003           10.97  10.40 10.92
+NODE_004           10.96  10.26 10.87
+NODE_005           11.22  10.53 11.46
+
+COMPARISON OF APPROACHES:
+----------------------------------------
+
+FedAvg Approaches:
+  sgd: R² = 0.6051, Conv = 316, Comm = 3.70 MB
+  neural_network: R² = 0.6214, Conv = 549, Comm = 519.61 MB
+
+Iterative Sufficient Statistics Approaches:
+  ridge: R² = 0.5856, Conv = 10, Comm = 4.79 MB
+
+
+COMMUNICATION EFFICIENCY:
+----------------------------------------
+ridge: 4.79 MB average, 10.0 rounds to converge
+sgd: 3.70 MB average, 316.0 rounds to converge
+neural_network: 519.61 MB average, 549.0 rounds to converge

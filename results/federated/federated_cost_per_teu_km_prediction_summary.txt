@@ -1,0 +1,65 @@
+IMPROVED FEDERATED LEARNING - COST_PER_TEU_KM_PREDICTION SUMMARY
+======================================================================
+
+Timestamp: 2025-08-16 18:24:05
+
+BEST CONFIGURATION:
+----------------------------------------
+Model: neural_network
+Aggregation method: FedAvg
+Local epochs: 1
+Global rounds: 1000
+Best R²: 0.6340
+Convergence round: 253
+Total communication: 239.45 MB
+Total time: 4.00 seconds
+
+MODEL PERFORMANCE BY NODE (Test R²):
+----------------------------------------
+model     neural_network  ridge    sgd
+node_id                               
+NODE_000          0.7301 0.6242 0.4343
+NODE_001          0.5755 0.4676 0.2928
+NODE_002          0.6801 0.5905 0.3651
+NODE_003          0.7492 0.6935 0.6032
+NODE_004          0.6120 0.5109 0.1965
+NODE_005          0.7710 0.7291 0.4847
+
+MODEL PERFORMANCE BY NODE (Test MAE):
+----------------------------------------
+model     neural_network  ridge  sgd
+node_id                             
+NODE_000            0.42   0.49 0.59
+NODE_001            0.26   0.26 0.27
+NODE_002            0.23   0.22 0.25
+NODE_003            0.49   0.54 0.60
+NODE_004            0.24   0.25 0.28
+NODE_005            0.49   0.52 0.64
+
+MODEL PERFORMANCE BY NODE (Test RMSE):
+----------------------------------------
+model     neural_network  ridge  sgd
+node_id                             
+NODE_000            0.55   0.65 0.80
+NODE_001            0.46   0.52 0.59
+NODE_002            0.32   0.36 0.45
+NODE_003            0.64   0.71 0.81
+NODE_004            0.36   0.40 0.51
+NODE_005            0.63   0.68 0.94
+
+COMPARISON OF APPROACHES:
+----------------------------------------
+
+FedAvg Approaches:
+  sgd: R² = 0.1572, Conv = 41, Comm = 0.48 MB
+  neural_network: R² = 0.6340, Conv = 253, Comm = 239.45 MB
+
+Iterative Sufficient Statistics Approaches:
+  ridge: R² = 0.2905, Conv = 10, Comm = 4.79 MB
+
+
+COMMUNICATION EFFICIENCY:
+----------------------------------------
+ridge: 4.79 MB average, 10.0 rounds to converge
+sgd: 0.48 MB average, 41.0 rounds to converge
+neural_network: 239.45 MB average, 253.0 rounds to converge

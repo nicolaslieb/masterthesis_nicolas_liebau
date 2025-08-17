@@ -1,0 +1,17 @@
+TIME-ORDERED EVALUATION RESULTS
+======================================================================
+
+Timestamp: 2025-08-12 08:20:49
+Target: asset_utilization_score
+Train/Test Split: 70%/30% (time-ordered)
+
+LOCAL PARADIGM:
+  Average Test R²: 0.3940
+  Std Dev Test R²: 0.0594
+
+CENTRALIZED PARADIGM:
+  Average Test R²: 0.5244
+  Std Dev Test R²: 0.0569
+  Pooled Train R²: 0.6198
+
+IMPROVEMENT: +33.1%

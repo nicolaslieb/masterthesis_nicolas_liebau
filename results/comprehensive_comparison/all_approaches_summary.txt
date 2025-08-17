@@ -1,0 +1,132 @@
+================================================================================
+COMPREHENSIVE COMPARISON: ALL LEARNING APPROACHES
+================================================================================
+
+APPROACHES COMPARED:
+----------------------------------------
+1. LOCAL BASELINE: Each node trains only on its own data (Full Privacy)
+2. CENTRALIZED: All data pooled for training (No Privacy)
+3. FEDERATED: Nodes share model parameters only (Privacy-Preserving)
+4. GOSSIP: Decentralized parameter sharing (Privacy-Preserving)
+
+
+============================================================
+ETA TASK ANALYSIS
+============================================================
+
+Average Performance (R² Score):
+------------------------------
+  LOCAL           : 0.5184
+  CENTRALIZED     : 0.5693
+  FEDERATED       : 0.5468
+  GOSSIP          : 0.5211
+
+Ranking:
+  1. CENTRALIZED (R² = 0.5693)
+  2. FEDERATED (R² = 0.5468)
+  3. GOSSIP (R² = 0.5211)
+  4. LOCAL (R² = 0.5184)
+
+Best Approach per Node:
+------------------------------
+  NODE_000: CENTRALIZED (R² = 0.5683)
+  NODE_001: FEDERATED (R² = 0.4896)
+  NODE_002: CENTRALIZED (R² = 0.5898)
+  NODE_003: CENTRALIZED (R² = 0.6249)
+  NODE_004: CENTRALIZED (R² = 0.6179)
+  NODE_005: FEDERATED (R² = 0.5550)
+
+Performance Gains vs Local Baseline:
+------------------------------
+  CENTRALIZED     : +9.8%
+  FEDERATED       : +5.5%
+  GOSSIP          : +0.5%
+
+============================================================
+COST_PER_TEU_KM TASK ANALYSIS
+============================================================
+
+Average Performance (R² Score):
+------------------------------
+  LOCAL           : 0.6445
+  CENTRALIZED     : 0.7345
+  FEDERATED       : 0.6863
+  GOSSIP          : 0.6503
+
+Ranking:
+  1. CENTRALIZED (R² = 0.7345)
+  2. FEDERATED (R² = 0.6863)
+  3. GOSSIP (R² = 0.6503)
+  4. LOCAL (R² = 0.6445)
+
+Best Approach per Node:
+------------------------------
+  NODE_000: CENTRALIZED (R² = 0.7796)
+  NODE_001: CENTRALIZED (R² = 0.7040)
+  NODE_002: CENTRALIZED (R² = 0.7003)
+  NODE_003: CENTRALIZED (R² = 0.7740)
+  NODE_004: CENTRALIZED (R² = 0.6495)
+  NODE_005: CENTRALIZED (R² = 0.7993)
+
+Performance Gains vs Local Baseline:
+------------------------------
+  CENTRALIZED     : +14.0%
+  FEDERATED       : +6.5%
+  GOSSIP          : +0.9%
+
+============================================================
+ASSET_UTILIZATION TASK ANALYSIS
+============================================================
+
+Average Performance (R² Score):
+------------------------------
+  LOCAL           : 0.7193
+  CENTRALIZED     : 0.7383
+  FEDERATED       : 0.7243
+  GOSSIP          : 0.7242
+
+Ranking:
+  1. CENTRALIZED (R² = 0.7383)
+  2. FEDERATED (R² = 0.7243)
+  3. GOSSIP (R² = 0.7242)
+  4. LOCAL (R² = 0.7193)
+
+Best Approach per Node:
+------------------------------
+  NODE_000: CENTRALIZED (R² = 0.8202)
+  NODE_001: LOCAL (R² = 0.6873)
+  NODE_002: CENTRALIZED (R² = 0.7077)
+  NODE_003: CENTRALIZED (R² = 0.7974)
+  NODE_004: CENTRALIZED (R² = 0.6823)
+  NODE_005: CENTRALIZED (R² = 0.7412)
+
+Performance Gains vs Local Baseline:
+------------------------------
+  CENTRALIZED     : +2.6%
+  FEDERATED       : +0.7%
+  GOSSIP          : +0.7%
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+PRIVACY-PRESERVING PERFORMANCE:
+----------------------------------------
+  ETA: FEDERATED (R² = 0.5468)
+  COST_PER_TEU_KM: FEDERATED (R² = 0.6863)
+  ASSET_UTILIZATION: FEDERATED (R² = 0.7243)
+
+PERFORMANCE vs PRIVACY TRADE-OFF:
+----------------------------------------
+• Centralized: Best performance but requires full data sharing
+• Federated: Near-centralized performance with privacy preservation
+• Gossip: Good performance with decentralized architecture
+• Local: Full privacy but potentially lower performance
+
+RECOMMENDATION:
+----------------------------------------
+Based on the analysis, FEDERATED LEARNING offers the best balance:
+- Preserves data privacy (no raw data sharing)
+- Achieves performance close to centralized approach
+- Suitable for regulatory compliance (GDPR, etc.)
+- Maintains competitive advantage while enabling collaboration

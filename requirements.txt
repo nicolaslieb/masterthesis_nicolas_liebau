@@ -1,0 +1,41 @@
+# Core scientific computing
+numpy>=1.21.0,<2.0.0
+pandas>=1.3.0,<2.0.0
+scipy>=1.7.0,<2.0.0
+
+# Machine learning
+scikit-learn>=1.0.0,<2.0.0
+joblib>=1.1.0,<2.0.0
+
+# Deep learning support
+# Note: Neural networks use sklearn's MLPRegressor
+
+# Visualization
+matplotlib>=3.4.0,<4.0.0
+seaborn>=0.11.0,<1.0.0
+
+# Network analysis for gossip learning
+networkx>=2.6.0,<4.0.0
+
+# System monitoring
+psutil>=5.8.0,<6.0.0
+
+# Feature importance analysis
+shap>=0.40.0,<1.0.0
+
+# Python standard library extensions
+# These are typically included but listed for completeness:
+# - argparse (built-in)
+# - json (built-in)
+# - pickle (built-in)
+# - datetime (built-in)
+# - typing (built-in)
+# - dataclasses (built-in Python 3.7+)
+# - warnings (built-in)
+# - os (built-in)
+# - sys (built-in)
+# - time (built-in)
+# - subprocess (built-in)
+# - random (built-in)
+# - copy (built-in)
+# - glob (built-in)

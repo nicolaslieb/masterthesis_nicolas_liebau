@@ -1,0 +1,61 @@
+Task,Paradigm,Model,Rank,Feature,Importance
+ETA Prediction,Federated,Ridge Regression,1,distance_km,3.304668588228211
+ETA Prediction,Federated,Ridge Regression,2,route_type_rail,1.6407497840112515
+ETA Prediction,Federated,Ridge Regression,3,route_type_road,1.5354064989805716
+ETA Prediction,Federated,Ridge Regression,4,holiday_impact_factor,1.344698738755303
+ETA Prediction,Federated,Ridge Regression,5,is_weekend,1.1494075064722582
+ETA Prediction,Federated,Ridge Regression,6,destination_Porto de Leixões,0.80177333810072
+ETA Prediction,Federated,Ridge Regression,7,destination_Porto de Setúbal,0.2643130571920425
+ETA Prediction,Federated,Ridge Regression,8,is_holiday,0.23540928299885888
+ETA Prediction,Federated,Ridge Regression,9,container_utilization,0.18268891709569623
+ETA Prediction,Federated,Ridge Regression,10,vehicle_capacity_teu,0.17773527589341748
+ETA Prediction,Federated,SGD Regressor,1,distance_km,2.8610555830069173
+ETA Prediction,Federated,SGD Regressor,2,vehicle_capacity_teu,0.8492080674606151
+ETA Prediction,Federated,SGD Regressor,3,route_type_road,0.812907257231556
+ETA Prediction,Federated,SGD Regressor,4,container_utilization,0.6433124823796618
+ETA Prediction,Federated,SGD Regressor,5,season_summer,0.4470593876921923
+ETA Prediction,Federated,SGD Regressor,6,season_spring,0.24482469970180887
+ETA Prediction,Federated,SGD Regressor,7,destination_Porto de Leixões,0.1680257429736408
+ETA Prediction,Federated,SGD Regressor,8,congestion_destination,0.15496910282171195
+ETA Prediction,Federated,SGD Regressor,9,origin_lat,0.15346860121096348
+ETA Prediction,Federated,SGD Regressor,10,dest_lon,0.1452325086150283
+ETA Prediction,Federated,Neural Network,1,distance_km,3.0057492404880835
+ETA Prediction,Federated,Neural Network,2,container_utilization,0.6645486762724944
+ETA Prediction,Federated,Neural Network,3,season_summer,0.5899254563604928
+ETA Prediction,Federated,Neural Network,4,route_type_rail,0.5397648775093329
+ETA Prediction,Federated,Neural Network,5,vehicle_capacity_teu,0.328563281392335
+ETA Prediction,Federated,Neural Network,6,holiday_impact_factor,0.2461987297076876
+ETA Prediction,Federated,Neural Network,7,season_spring,0.1348111801693318
+ETA Prediction,Federated,Neural Network,8,payload_weight_kg,0.1273717836267184
+ETA Prediction,Federated,Neural Network,9,driving_hours_today,0.09744727714194332
+ETA Prediction,Federated,Neural Network,10,total_weight_kg,0.07769342018566187
+ETA Prediction,Gossip,Ridge Regression,1,distance_km,3.3158809329720125
+ETA Prediction,Gossip,Ridge Regression,2,route_type_road,1.7088485399828153
+ETA Prediction,Gossip,Ridge Regression,3,route_type_rail,1.69425495972333
+ETA Prediction,Gossip,Ridge Regression,4,holiday_impact_factor,1.3140643416039817
+ETA Prediction,Gossip,Ridge Regression,5,is_weekend,1.1283571283384903
+ETA Prediction,Gossip,Ridge Regression,6,destination_Porto de Leixões,0.768759549575532
+ETA Prediction,Gossip,Ridge Regression,7,destination_Porto de Setúbal,0.28324907760958246
+ETA Prediction,Gossip,Ridge Regression,8,is_holiday,0.23116436692310088
+ETA Prediction,Gossip,Ridge Regression,9,vehicle_capacity_teu,0.17433056718269577
+ETA Prediction,Gossip,Ridge Regression,10,destination_Porto de Lisboa,0.16575609917726514
+ETA Prediction,Gossip,SGD Regressor,1,distance_km,3.170131095987465
+ETA Prediction,Gossip,SGD Regressor,2,container_utilization,1.4587269111183159
+ETA Prediction,Gossip,SGD Regressor,3,route_type_rail,1.2821861307974112
+ETA Prediction,Gossip,SGD Regressor,4,holiday_impact_factor,0.9161844084212887
+ETA Prediction,Gossip,SGD Regressor,5,is_weekend,0.7090791907765727
+ETA Prediction,Gossip,SGD Regressor,6,container_teu,0.4754984036176675
+ETA Prediction,Gossip,SGD Regressor,7,route_type_road,0.4109783983515115
+ETA Prediction,Gossip,SGD Regressor,8,driving_hours_today,0.17333905536789504
+ETA Prediction,Gossip,SGD Regressor,9,season_summer,0.1715335063945426
+ETA Prediction,Gossip,SGD Regressor,10,driving_hours_week,0.15147545723970507
+ETA Prediction,Gossip,Neural Network,1,distance_km,4.306540682859548
+ETA Prediction,Gossip,Neural Network,2,container_utilization,1.3147632939706848
+ETA Prediction,Gossip,Neural Network,3,route_type_rail,0.7999447199332879
+ETA Prediction,Gossip,Neural Network,4,season_summer,0.5808527128348733
+ETA Prediction,Gossip,Neural Network,5,route_type_road,0.37215204854748174
+ETA Prediction,Gossip,Neural Network,6,driving_hours_week,0.29528635197044123
+ETA Prediction,Gossip,Neural Network,7,driving_hours_today,0.23920872205042126
+ETA Prediction,Gossip,Neural Network,8,container_teu,0.1682686502374983
+ETA Prediction,Gossip,Neural Network,9,vehicle_capacity_teu,0.14782630029886037
+ETA Prediction,Gossip,Neural Network,10,dest_lat,0.1311851261561455

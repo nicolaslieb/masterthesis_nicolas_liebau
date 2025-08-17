@@ -1,0 +1,164 @@
+{
+  "generator": "PredictableFederatedDataGenerator",
+  "version": "1.0.0",
+  "generated_at": "2025-08-16T21:24:17.450809",
+  "num_nodes": 6,
+  "samples_per_node": "variable",
+  "features": {
+    "temporal": [
+      "hour",
+      "day_of_week",
+      "month",
+      "season",
+      "is_weekend",
+      "is_holiday"
+    ],
+    "geographic": [
+      "origin_lat",
+      "origin_lon",
+      "dest_lat",
+      "dest_lon",
+      "origin_type",
+      "dest_type",
+      "origin_region",
+      "dest_region"
+    ],
+    "route": [
+      "distance_km",
+      "route_type",
+      "transfer_time_hours",
+      "num_legs"
+    ],
+    "vehicle": [
+      "vehicle_class",
+      "vehicle_emission_class",
+      "vehicle_capacity_teu"
+    ],
+    "container": [
+      "container_type",
+      "payload_weight_kg",
+      "total_weight_kg",
+      "container_teu",
+      "container_utilization"
+    ],
+    "weather": [
+      "temperature_celsius",
+      "is_raining",
+      "wind_speed_kmh"
+    ],
+    "congestion": [
+      "congestion_origin",
+      "congestion_destination",
+      "holiday_impact_factor"
+    ],
+    "cargo": [
+      "is_hazmat",
+      "is_refrigerated",
+      "is_fragile",
+      "priority_level"
+    ],
+    "regulations": [
+      "driving_hours_today",
+      "driving_hours_week",
+      "needs_rest_break"
+    ],
+    "categorical": [
+      "origin",
+      "destination",
+      "season",
+      "node_specialization"
+    ]
+  },
+  "targets": [
+    "eta_hours",
+    "cost_per_teu_km",
+    "asset_utilization_score"
+  ],
+  "use_fl_metrics": true,
+  "modifications": {
+    "improved_predictability": true,
+    "moderate_data_scarcity": true,
+    "reduced_noise": true,
+    "simplified_patterns": true,
+    "better_sensor_quality": true,
+    "clearer_relationships": true,
+    "latent_global_factor": true,
+    "mild_shocks": true
+  },
+  "nodes": {
+    "NODE_000": {
+      "samples": 1000,
+      "file": "NODE_000_data.csv",
+      "specialization": "maritime",
+      "location": "Porto de Sines",
+      "temporal_coverage": "morning",
+      "route_coverage_percent": 0.25,
+      "avg_sensor_quality": 0.7062385098341631,
+      "rare_events_visible": [
+        "port_strike"
+      ]
+    },
+    "NODE_001": {
+      "samples": 1200,
+      "file": "NODE_001_data.csv",
+      "specialization": "rail",
+      "location": "Lisboa",
+      "temporal_coverage": "afternoon",
+      "route_coverage_percent": 0.25,
+      "avg_sensor_quality": 0.6977888373563719,
+      "rare_events_visible": [
+        "extreme_weather"
+      ]
+    },
+    "NODE_002": {
+      "samples": 900,
+      "file": "NODE_002_data.csv",
+      "specialization": "road",
+      "location": "Porto",
+      "temporal_coverage": "evening",
+      "route_coverage_percent": 0.25,
+      "avg_sensor_quality": 0.6943420213028719,
+      "rare_events_visible": [
+        "equipment_failure"
+      ]
+    },
+    "NODE_003": {
+      "samples": 1100,
+      "file": "NODE_003_data.csv",
+      "specialization": "intermodal",
+      "location": "Porto de Lisboa",
+      "temporal_coverage": "night",
+      "route_coverage_percent": 0.25,
+      "avg_sensor_quality": 0.6847115468657073,
+      "rare_events_visible": [
+        "port_strike",
+        "extreme_weather"
+      ]
+    },
+    "NODE_004": {
+      "samples": 1300,
+      "file": "NODE_004_data.csv",
+      "specialization": "road",
+      "location": "Coimbra",
+      "temporal_coverage": "morning",
+      "route_coverage_percent": 0.25,
+      "avg_sensor_quality": 0.6873184646284074,
+      "rare_events_visible": [
+        "equipment_failure"
+      ]
+    },
+    "NODE_005": {
+      "samples": 800,
+      "file": "NODE_005_data.csv",
+      "specialization": "maritime",
+      "location": "Porto de Leix\u00f5es",
+      "temporal_coverage": "afternoon",
+      "route_coverage_percent": 0.25,
+      "avg_sensor_quality": 0.6927589832709404,
+      "rare_events_visible": [
+        "port_strike",
+        "extreme_weather"
+      ]
+    }
+  }
+}

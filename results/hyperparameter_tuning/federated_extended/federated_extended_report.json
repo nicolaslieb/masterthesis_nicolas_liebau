@@ -1,0 +1,202 @@
+{
+  "results": [
+    {
+      "config": {
+        "name": "config_5",
+        "max_rounds": 1000,
+        "local_epochs": 1,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=1"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5415,
+          "convergence": 110
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6769,
+          "convergence": 140
+        },
+        "asset_utilization": {
+          "r2": 0.6989,
+          "convergence": 390
+        }
+      },
+      "avg_r2": 0.6391,
+      "avg_convergence": 213.33333333333334,
+      "duration": 35.78893733024597,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_6",
+        "max_rounds": 1000,
+        "local_epochs": 3,
+        "patience": 30,
+        "description": "Rounds=1000, Epochs=3"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5416,
+          "convergence": 110
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6768,
+          "convergence": 130
+        },
+        "asset_utilization": {
+          "r2": 0.6989,
+          "convergence": 1
+        }
+      },
+      "avg_r2": 0.6391,
+      "avg_convergence": 80.33333333333333,
+      "duration": 52.038244009017944,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_4",
+        "max_rounds": 100,
+        "local_epochs": 3,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=3"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5399,
+          "convergence": 100
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6648,
+          "convergence": 100
+        },
+        "asset_utilization": {
+          "r2": 0.5514,
+          "convergence": 1
+        }
+      },
+      "avg_r2": 0.5853666666666667,
+      "avg_convergence": 67.0,
+      "duration": 33.16302704811096,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_3",
+        "max_rounds": 100,
+        "local_epochs": 1,
+        "patience": 30,
+        "description": "Rounds=100, Epochs=1"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5398,
+          "convergence": 100
+        },
+        "cost_per_teu_km": {
+          "r2": 0.664,
+          "convergence": 100
+        },
+        "asset_utilization": {
+          "r2": 0.5496,
+          "convergence": 1
+        }
+      },
+      "avg_r2": 0.5844666666666667,
+      "avg_convergence": 67.0,
+      "duration": 18.928415060043335,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_2",
+        "max_rounds": 50,
+        "local_epochs": 3,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=3"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5207,
+          "convergence": 1
+        },
+        "cost_per_teu_km": {
+          "r2": 0.6182,
+          "convergence": 50
+        },
+        "asset_utilization": {
+          "r2": -0.6279,
+          "convergence": 1
+        }
+      },
+      "avg_r2": 0.17033333333333334,
+      "avg_convergence": 17.333333333333332,
+      "duration": 20.945568084716797,
+      "success": true
+    },
+    {
+      "config": {
+        "name": "config_1",
+        "max_rounds": 50,
+        "local_epochs": 1,
+        "patience": 30,
+        "description": "Rounds=50, Epochs=1"
+      },
+      "metrics": {
+        "eta": {
+          "r2": 0.5192,
+          "convergence": 1
+        },
+        "cost_per_teu_km": {
+          "r2": 0.616,
+          "convergence": 50
+        },
+        "asset_utilization": {
+          "r2": -0.7278,
+          "convergence": 1
+        }
+      },
+      "avg_r2": 0.1358,
+      "avg_convergence": 17.333333333333332,
+      "duration": 12.047768115997314,
+      "success": true
+    }
+  ],
+  "base_config": {
+    "config": {
+      "name": "config_1",
+      "max_rounds": 50,
+      "local_epochs": 1,
+      "patience": 30,
+      "description": "Rounds=50, Epochs=1"
+    },
+    "metrics": {
+      "eta": {
+        "r2": 0.5192,
+        "convergence": 1
+      },
+      "cost_per_teu_km": {
+        "r2": 0.616,
+        "convergence": 50
+      },
+      "asset_utilization": {
+        "r2": -0.7278,
+        "convergence": 1
+      }
+    },
+    "avg_r2": 0.1358,
+    "avg_convergence": 17.333333333333332,
+    "duration": 12.047768115997314,
+    "success": true
+  },
+  "base_rank": 6,
+  "best_config": {
+    "name": "config_5",
+    "max_rounds": 1000,
+    "local_epochs": 1,
+    "patience": 30,
+    "description": "Rounds=1000, Epochs=1"
+  },
+  "verdict": "SUBOPTIMAL"
+}

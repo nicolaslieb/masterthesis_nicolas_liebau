@@ -1,0 +1,35 @@
+CENTRALISED BASELINE - ETA PREDICTION RESULTS
+==================================================
+
+Timestamp: 2025-08-16 14:06:10
+
+Model Performance Summary (Test Set):
+----------------------------------------
+
+RIDGE:
+  R² Score: 0.5591
+  MAE: 2.6353 hours
+  MAPE: 131.79%
+  RMSE: 3.6578 hours
+  Training Time: 0.06 seconds
+  Memory Used: 8.47 MB
+
+SGD:
+  R² Score: 0.5520
+  MAE: 2.6486 hours
+  MAPE: 139.43%
+  RMSE: 3.6870 hours
+  Training Time: 0.06 seconds
+  Memory Used: 12.11 MB
+
+NEURAL_NETWORK:
+  R² Score: 0.5811
+  MAE: 2.5859 hours
+  MAPE: 129.60%
+  RMSE: 3.5654 hours
+  Training Time: 0.40 seconds
+  Memory Used: 8.95 MB
+
+
+Best Model (by R² score): neural_network
+Best R² Score: 0.5811

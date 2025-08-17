@@ -1,0 +1,61 @@
+Task,Paradigm,Model,Rank,Feature,Importance
+Asset Utilization,Federated,Ridge Regression,1,route_type_road,39.308452753823964
+Asset Utilization,Federated,Ridge Regression,2,route_type_rail,10.472080677981074
+Asset Utilization,Federated,Ridge Regression,3,season_summer,9.081943398891088
+Asset Utilization,Federated,Ridge Regression,4,container_teu,5.910580017234162
+Asset Utilization,Federated,Ridge Regression,5,destination_Porto de Leixões,4.95993298262608
+Asset Utilization,Federated,Ridge Regression,6,temperature_celsius,4.821618708102466
+Asset Utilization,Federated,Ridge Regression,7,season_spring,4.676253884970787
+Asset Utilization,Federated,Ridge Regression,8,destination_Porto de Setúbal,3.7997010334952086
+Asset Utilization,Federated,Ridge Regression,9,container_utilization,3.625440478968615
+Asset Utilization,Federated,Ridge Regression,10,destination_Porto de Lisboa,3.5992249180909703
+Asset Utilization,Federated,SGD Regressor,1,route_type_road,10.737731775589985
+Asset Utilization,Federated,SGD Regressor,2,container_utilization,8.321266874138205
+Asset Utilization,Federated,SGD Regressor,3,season_summer,4.365646330502891
+Asset Utilization,Federated,SGD Regressor,4,route_type_rail,3.080072541406261
+Asset Utilization,Federated,SGD Regressor,5,season_spring,2.820839032882213
+Asset Utilization,Federated,SGD Regressor,6,distance_km,2.563655903492162
+Asset Utilization,Federated,SGD Regressor,7,vehicle_emission_class_Electric,2.1538110850006404
+Asset Utilization,Federated,SGD Regressor,8,temperature_celsius,2.133676542334686
+Asset Utilization,Federated,SGD Regressor,9,driving_hours_today,1.5150207030346805
+Asset Utilization,Federated,SGD Regressor,10,destination_Porto de Setúbal,0.938944669085927
+Asset Utilization,Federated,Neural Network,1,container_utilization,9.30832269121724
+Asset Utilization,Federated,Neural Network,2,route_type_road,5.441250083954513
+Asset Utilization,Federated,Neural Network,3,season_summer,5.299610898047441
+Asset Utilization,Federated,Neural Network,4,season_spring,2.8716130765218106
+Asset Utilization,Federated,Neural Network,5,payload_weight_kg,2.0171660460504675
+Asset Utilization,Federated,Neural Network,6,temperature_celsius,1.986292367109678
+Asset Utilization,Federated,Neural Network,7,distance_km,1.7300824944973978
+Asset Utilization,Federated,Neural Network,8,vehicle_capacity_teu,1.4167096544269067
+Asset Utilization,Federated,Neural Network,9,total_weight_kg,1.4128494352042722
+Asset Utilization,Federated,Neural Network,10,vehicle_emission_class_Electric,1.2825468829979072
+Asset Utilization,Gossip,Ridge Regression,1,route_type_road,39.578889808371606
+Asset Utilization,Gossip,Ridge Regression,2,route_type_rail,10.743863402430405
+Asset Utilization,Gossip,Ridge Regression,3,season_summer,8.58247136900402
+Asset Utilization,Gossip,Ridge Regression,4,container_teu,5.734818768966624
+Asset Utilization,Gossip,Ridge Regression,5,destination_Porto de Leixões,5.07239860628472
+Asset Utilization,Gossip,Ridge Regression,6,temperature_celsius,4.574423983211764
+Asset Utilization,Gossip,Ridge Regression,7,destination_Porto de Lisboa,4.477069040891082
+Asset Utilization,Gossip,Ridge Regression,8,season_spring,4.239172849903689
+Asset Utilization,Gossip,Ridge Regression,9,destination_Porto de Setúbal,3.986654488249371
+Asset Utilization,Gossip,Ridge Regression,10,container_utilization,3.532272088379011
+Asset Utilization,Gossip,SGD Regressor,1,container_utilization,11.473880078916238
+Asset Utilization,Gossip,SGD Regressor,2,route_type_road,11.165304207098957
+Asset Utilization,Gossip,SGD Regressor,3,route_type_rail,2.792091856024454
+Asset Utilization,Gossip,SGD Regressor,4,distance_km,2.7071234864383062
+Asset Utilization,Gossip,SGD Regressor,5,container_teu,1.7545519492956005
+Asset Utilization,Gossip,SGD Regressor,6,driving_hours_week,0.9788746325037819
+Asset Utilization,Gossip,SGD Regressor,7,hour,0.668478391772722
+Asset Utilization,Gossip,SGD Regressor,8,driving_hours_today,0.6667232732422089
+Asset Utilization,Gossip,SGD Regressor,9,origin_lat,0.6331336947037937
+Asset Utilization,Gossip,SGD Regressor,10,congestion_destination,0.6299085648205811
+Asset Utilization,Gossip,Neural Network,1,container_utilization,10.433648168602446
+Asset Utilization,Gossip,Neural Network,2,route_type_road,5.8598000411673725
+Asset Utilization,Gossip,Neural Network,3,distance_km,3.1272990889318066
+Asset Utilization,Gossip,Neural Network,4,driving_hours_week,3.1219139238504092
+Asset Utilization,Gossip,Neural Network,5,season_summer,2.8644226060534903
+Asset Utilization,Gossip,Neural Network,6,payload_weight_kg,2.3833706738798868
+Asset Utilization,Gossip,Neural Network,7,driving_hours_today,1.7003151361876034
+Asset Utilization,Gossip,Neural Network,8,total_weight_kg,1.5642572316230665
+Asset Utilization,Gossip,Neural Network,9,route_type_rail,1.4585144057980024
+Asset Utilization,Gossip,Neural Network,10,container_teu,1.0036561734847134

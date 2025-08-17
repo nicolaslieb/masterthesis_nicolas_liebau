@@ -1,0 +1,61 @@
+Task,Paradigm,Model,Rank,Feature,Importance
+Cost per TEU-km,Federated,Ridge Regression,1,season_summer,0.6086344196088543
+Cost per TEU-km,Federated,Ridge Regression,2,container_utilization,0.3283807654967663
+Cost per TEU-km,Federated,Ridge Regression,3,destination_Porto de Setúbal,0.32708095507264057
+Cost per TEU-km,Federated,Ridge Regression,4,route_type_rail,0.32102971209080317
+Cost per TEU-km,Federated,Ridge Regression,5,temperature_celsius,0.30484970758328084
+Cost per TEU-km,Federated,Ridge Regression,6,season_spring,0.29226633407236763
+Cost per TEU-km,Federated,Ridge Regression,7,destination_Porto de Leixões,0.2570190127530923
+Cost per TEU-km,Federated,Ridge Regression,8,destination_Porto de Lisboa,0.16062195162235995
+Cost per TEU-km,Federated,Ridge Regression,9,container_teu,0.15554436558017867
+Cost per TEU-km,Federated,Ridge Regression,10,vehicle_capacity_teu,0.1466855758371128
+Cost per TEU-km,Federated,SGD Regressor,1,vehicle_capacity_teu,0.23936553305233757
+Cost per TEU-km,Federated,SGD Regressor,2,container_utilization,0.17127353419580188
+Cost per TEU-km,Federated,SGD Regressor,3,distance_km,0.08532068335438286
+Cost per TEU-km,Federated,SGD Regressor,4,route_type_road,0.06971639449747967
+Cost per TEU-km,Federated,SGD Regressor,5,container_teu,0.06666872426795505
+Cost per TEU-km,Federated,SGD Regressor,6,total_weight_kg,0.0595716785746706
+Cost per TEU-km,Federated,SGD Regressor,7,payload_weight_kg,0.058307663570287174
+Cost per TEU-km,Federated,SGD Regressor,8,driving_hours_today,0.055445937984026854
+Cost per TEU-km,Federated,SGD Regressor,9,congestion_origin,0.05376415536028288
+Cost per TEU-km,Federated,SGD Regressor,10,season_summer,0.05018048143337458
+Cost per TEU-km,Federated,Neural Network,1,container_utilization,0.4568101818481308
+Cost per TEU-km,Federated,Neural Network,2,route_type_rail,0.3515169731122636
+Cost per TEU-km,Federated,Neural Network,3,container_teu,0.27954905558780335
+Cost per TEU-km,Federated,Neural Network,4,total_weight_kg,0.2359691282070902
+Cost per TEU-km,Federated,Neural Network,5,route_type_road,0.2233616992665257
+Cost per TEU-km,Federated,Neural Network,6,distance_km,0.1418514565703213
+Cost per TEU-km,Federated,Neural Network,7,driving_hours_today,0.08408819289171648
+Cost per TEU-km,Federated,Neural Network,8,vehicle_capacity_teu,0.0830948696469987
+Cost per TEU-km,Federated,Neural Network,9,driving_hours_week,0.06440726344207794
+Cost per TEU-km,Federated,Neural Network,10,season_summer,0.04829681933882205
+Cost per TEU-km,Gossip,Ridge Regression,1,total_weight_kg,1.8927495164404662
+Cost per TEU-km,Gossip,Ridge Regression,2,payload_weight_kg,1.6568671259612584
+Cost per TEU-km,Gossip,Ridge Regression,3,season_summer,0.630792725642827
+Cost per TEU-km,Gossip,Ridge Regression,4,destination_Porto de Setúbal,0.33111012731762757
+Cost per TEU-km,Gossip,Ridge Regression,5,container_utilization,0.328378877054915
+Cost per TEU-km,Gossip,Ridge Regression,6,route_type_rail,0.3268190905188252
+Cost per TEU-km,Gossip,Ridge Regression,7,temperature_celsius,0.31572938110313603
+Cost per TEU-km,Gossip,Ridge Regression,8,season_spring,0.3030334552652015
+Cost per TEU-km,Gossip,Ridge Regression,9,destination_Porto de Leixões,0.26148640074333773
+Cost per TEU-km,Gossip,Ridge Regression,10,destination_Porto de Lisboa,0.16879077882077406
+Cost per TEU-km,Gossip,SGD Regressor,1,route_type_road,0.8839441153292116
+Cost per TEU-km,Gossip,SGD Regressor,2,route_type_rail,0.5979217573064556
+Cost per TEU-km,Gossip,SGD Regressor,3,container_teu,0.2902702602315831
+Cost per TEU-km,Gossip,SGD Regressor,4,distance_km,0.1323991464005502
+Cost per TEU-km,Gossip,SGD Regressor,5,container_utilization,0.11204618375240737
+Cost per TEU-km,Gossip,SGD Regressor,6,driving_hours_today,0.10731973941155372
+Cost per TEU-km,Gossip,SGD Regressor,7,vehicle_capacity_teu,0.1029113961829
+Cost per TEU-km,Gossip,SGD Regressor,8,driving_hours_week,0.0906395042830378
+Cost per TEU-km,Gossip,SGD Regressor,9,destination_Porto de Setúbal,0.06886637734154744
+Cost per TEU-km,Gossip,SGD Regressor,10,season_summer,0.05712291563144573
+Cost per TEU-km,Gossip,Neural Network,1,container_utilization,0.6232901058044114
+Cost per TEU-km,Gossip,Neural Network,2,route_type_rail,0.48096126457478133
+Cost per TEU-km,Gossip,Neural Network,3,container_teu,0.34947094587379757
+Cost per TEU-km,Gossip,Neural Network,4,route_type_road,0.1807565822353754
+Cost per TEU-km,Gossip,Neural Network,5,driving_hours_week,0.14659467811543023
+Cost per TEU-km,Gossip,Neural Network,6,driving_hours_today,0.14251354383310375
+Cost per TEU-km,Gossip,Neural Network,7,distance_km,0.13359679021163107
+Cost per TEU-km,Gossip,Neural Network,8,total_weight_kg,0.13230788702522273
+Cost per TEU-km,Gossip,Neural Network,9,payload_weight_kg,0.03832461834280954
+Cost per TEU-km,Gossip,Neural Network,10,destination_Porto de Leixões,0.030103010983650227

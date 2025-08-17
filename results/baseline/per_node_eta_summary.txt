@@ -1,0 +1,92 @@
+PER-NODE BASELINE - ETA PREDICTION RESULTS
+======================================================================
+
+Timestamp: 2025-08-16 14:06:05
+
+NODE STATISTICS:
+----------------------------------------
+NODE_000: 1000 samples
+NODE_001: 1200 samples
+NODE_002: 900 samples
+NODE_003: 1100 samples
+NODE_004: 1300 samples
+NODE_005: 800 samples
+
+Total samples across all nodes: 6300
+
+MODEL PERFORMANCE BY NODE (Test R²):
+----------------------------------------
+model     neural_network   ridge     sgd
+node_id                                 
+NODE_000          0.4961  0.5158  0.5178
+NODE_001          0.3633  0.4649  0.4588
+NODE_002          0.3898  0.4515  0.4740
+NODE_003          0.4589  0.5303  0.5494
+NODE_004          0.5195  0.5908  0.5904
+NODE_005          0.5133  0.4979  0.5028
+
+MODEL PERFORMANCE BY NODE (Test MAE):
+----------------------------------------
+model     neural_network  ridge   sgd
+node_id                              
+NODE_000            3.90   3.75  3.72
+NODE_001            2.40   2.24  2.23
+NODE_002            2.87   2.74  2.64
+NODE_003            2.68   2.52  2.52
+NODE_004            2.34   2.10  2.09
+NODE_005            3.39   3.57  3.59
+
+MODEL PERFORMANCE BY NODE (Test RMSE):
+----------------------------------------
+model     neural_network  ridge   sgd
+node_id                              
+NODE_000            5.42   5.31  5.30
+NODE_001            3.16   2.90  2.91
+NODE_002            3.88   3.68  3.61
+NODE_003            3.50   3.26  3.20
+NODE_004            3.16   2.92  2.92
+NODE_005            4.43   4.50  4.48
+
+WEIGHTED AVERAGE PERFORMANCE (All Nodes):
+----------------------------------------
+
+RIDGE:
+  Weighted R² Score: 0.5126
+  Weighted MAE: 2.7391 hours
+  Weighted MAPE: 132.45%
+  Weighted RMSE: 3.6654 hours
+  R² Std Dev: 0.0501
+  R² Range: [0.4515, 0.5908]
+
+SGD:
+  Weighted R² Score: 0.5189
+  Weighted MAE: 2.7207 hours
+  Weighted MAPE: 136.28%
+  Weighted RMSE: 3.6417 hours
+  R² Std Dev: 0.0487
+  R² Range: [0.4588, 0.5904]
+
+NEURAL_NETWORK:
+  Weighted R² Score: 0.4562
+  Weighted MAE: 2.8675 hours
+  Weighted MAPE: 143.28%
+  Weighted RMSE: 3.8446 hours
+  R² Std Dev: 0.0662
+  R² Range: [0.3633, 0.5195]
+
+
+PERFORMANCE VARIATION ACROSS NODES:
+----------------------------------------
+ridge: R² std dev = 0.0501
+sgd: R² std dev = 0.0487
+neural_network: R² std dev = 0.0662
+
+
+BEST MODEL PER NODE:
+----------------------------------------
+NODE_000: sgd (R² = 0.5178)
+NODE_001: ridge (R² = 0.4649)
+NODE_002: sgd (R² = 0.4740)
+NODE_003: sgd (R² = 0.5494)
+NODE_004: ridge (R² = 0.5908)
+NODE_005: neural_network (R² = 0.5133)

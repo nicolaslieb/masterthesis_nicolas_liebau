@@ -1,0 +1,69 @@
+CENTRALISED (GLOBAL MODEL) EVALUATED PER NODE
+============================================================
+
+Timestamp: 2025-08-16 14:06:14
+
+NODES AND TEST SAMPLE COUNTS:
+----------------------------------------
+  Node NODE_000: 624 test samples
+  Node NODE_001: 645 test samples
+  Node NODE_002: 552 test samples
+  Node NODE_003: 666 test samples
+  Node NODE_004: 801 test samples
+  Node NODE_005: 462 test samples
+
+Total samples across all nodes: 3750
+
+MODEL PERFORMANCE BY NODE (Test R²):
+----------------------------------------
+model     neural_network   ridge     sgd
+node_id                                 
+NODE_000          0.8107  0.8202  0.8191
+NODE_001          0.6741  0.6746  0.6811
+NODE_002          0.7077  0.7066  0.7017
+NODE_003          0.7937  0.7974  0.7927
+NODE_004          0.6823  0.6794  0.6671
+NODE_005          0.7302  0.7412  0.7378
+
+MODEL PERFORMANCE BY NODE (Test MAE):
+----------------------------------------
+model     neural_network  ridge   sgd
+node_id                              
+NODE_000            8.02   7.78  7.81
+NODE_001            8.60   8.54  8.46
+NODE_002            8.68   8.72  8.85
+NODE_003            8.10   8.06  8.15
+NODE_004            8.14   8.17  8.32
+NODE_005            8.21   8.09  8.13
+
+MODEL PERFORMANCE BY NODE (Test RMSE):
+----------------------------------------
+model     neural_network  ridge    sgd
+node_id                               
+NODE_000            9.73   9.48   9.51
+NODE_001           10.93  10.93  10.82
+NODE_002           10.91  10.93  11.02
+NODE_003           10.09  10.00  10.11
+NODE_004           10.09  10.13  10.33
+NODE_005           10.45  10.23  10.30
+
+WEIGHTED AVERAGE PERFORMANCE ACROSS NODES:
+----------------------------------------
+
+RIDGE:
+  Weighted R²: 0.7346 (std: 0.0612)
+  Weighted MAE: 8.2182
+  Weighted MAPE: 14.03%
+  Weighted RMSE: 10.2678
+
+SGD:
+  Weighted R²: 0.7309 (std: 0.0617)
+  Weighted MAE: 8.2857
+  Weighted MAPE: 14.12%
+  Weighted RMSE: 10.3367
+
+NEURAL_NETWORK:
+  Weighted R²: 0.7317 (std: 0.0573)
+  Weighted MAE: 8.2806
+  Weighted MAPE: 14.12%
+  Weighted RMSE: 10.3396
